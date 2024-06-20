@@ -2,4 +2,4 @@ Welcome to the flee wiki! Please add any links or resources suitable for develop
 
 Topics covered: 
 
-* DFlee Literature
+* DFlee Literature - Include a link + short summary of the paper/source in the relevant section.
